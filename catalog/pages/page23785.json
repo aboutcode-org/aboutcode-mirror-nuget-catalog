@@ -1,0 +1,2857 @@
+{
+  "@id": "https://api.nuget.org/v3/catalog0/page23785.json",
+  "@type": "CatalogPage",
+  "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+  "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+  "count": 353,
+  "parent": "https://api.nuget.org/v3/catalog0/index.json",
+  "items": [
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.dataproviders.gitlab.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.DataProviders.GitLab",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.idempotency.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Idempotency.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.featureflags.openfeature.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.FeatureFlags.OpenFeature",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.mediator.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.Mediator",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.dataproviders.dropbox.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.DataProviders.Dropbox",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/ternary.hyrest.dependencyinjection.1.3.72726.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Ternary.HyRest.DependencyInjection",
+      "nuget:version": "1.3.72726"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/soenneker.google.indexingservice.11.0.2483.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Soenneker.Google.IndexingService",
+      "nuget:version": "11.0.2483"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.clientevents.aspnetcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.ClientEvents.AspNetCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/ternary.hyrest.dependencyinjection.1.0.71526.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Ternary.HyRest.DependencyInjection",
+      "nuget:version": "1.0.71526"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.connections.tcp.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Connections.Tcp",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.devices.postgresql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Devices.PostgreSql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.authorization.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Authorization.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.actors.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Actors.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.connections.aspnetcore.simulation.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Connections.AspNetCore.Simulation",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.caching.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.Caching",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.clientevents.postgresql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.ClientEvents.PostgreSql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/hyrest.dependencyinjection.10.0.26.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "HyRest.DependencyInjection",
+      "nuget:version": "10.0.26"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/ternary.hyrest.dependencyinjection.1.1.71926.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Ternary.HyRest.DependencyInjection",
+      "nuget:version": "1.1.71926"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.grpc.aspnetcore.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Grpc.AspNetCore",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.grpc.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Grpc",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/ternary.hyrest.dependencyinjection.1.1.71826.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Ternary.HyRest.DependencyInjection",
+      "nuget:version": "1.1.71826"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.api.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.Api",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.dataproviders.airtable.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.DataProviders.Airtable",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.caching.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Caching",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.sql.tenancy.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.Sql.Tenancy",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.webpush.aspnetcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.WebPush.AspNetCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.aspnetcore.schemageneration.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.AspNetCore.SchemaGeneration",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.parsers.archive.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.Parsers.Archive",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.featureflags.featuremanagement.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.FeatureFlags.FeatureManagement",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/elarion.featureflags.featuremanagement.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Elarion.FeatureFlags.FeatureManagement",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/soenneker.semantickernel.cache.options.11.0.352.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Soenneker.SemanticKernel.Cache.Options",
+      "nuget:version": "11.0.352"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.dataproviders.bitbucket.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.DataProviders.Bitbucket",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/soenneker.anglesharp.parser.11.0.165.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Soenneker.AngleSharp.Parser",
+      "nuget:version": "11.0.165"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.11.09/rag.net.embeddings.onnx.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "235ef76f-3e62-46de-8ab5-6caac039dd02",
+      "commitTimeStamp": "2026-12-12T22:11:09.2079736Z",
+      "nuget:id": "Rag.NET.Embeddings.Onnx",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.parsers.epub.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.Parsers.Epub",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.apppasswords.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.AppPasswords",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.templates.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Templates",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.entityframeworkcore.unitofwork.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.EntityFrameworkCore.UnitOfWork",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/deltaq.utility.memory.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "DeltaQ.Utility.Memory",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.entityframeworkcore.bulkoperations.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.EntityFrameworkCore.BulkOperations",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.parsers.azuredocumentintelligence.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.Parsers.AzureDocumentIntelligence",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.clientevents.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.ClientEvents",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/hyrest.abstractions.10.0.25.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "HyRest.Abstractions",
+      "nuget:version": "10.0.25"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.grpc.aspnetcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Grpc.AspNetCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.vectorstores.qdrant.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.VectorStores.Qdrant",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.vectorstores.azureaisearch.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.VectorStores.AzureAISearch",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.caching.postgresql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Caching.PostgreSql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/d2itemtoolkit.0.5.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "D2ItemToolkit",
+      "nuget:version": "0.5.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.validation.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Validation",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.dataproviders.asana.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.DataProviders.Asana",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.testing.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Testing",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.evaluation.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.Evaluation",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.caldav.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.CalDav",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.sql.tenancy.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Sql.Tenancy",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.caldav.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.CalDav",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.entityframeworkcore.bulkoperations.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.EntityFrameworkCore.BulkOperations",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.mcp.tool.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.Mcp.Tool",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.testing.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Testing",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.calendars.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Calendars",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/rag.net.storage.sqlite.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Rag.NET.Storage.Sqlite",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.coordination.postgresql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Coordination.PostgreSql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.10.23/elarion.devices.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "663d2e09-c757-4b24-894c-21c3cdce0e22",
+      "commitTimeStamp": "2026-12-12T22:10:23.2361348Z",
+      "nuget:id": "Elarion.Devices.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/elarion.messaging.outbox.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Elarion.Messaging.Outbox",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.api.client.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.Api.Client",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.vectorstores.pinecone.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.VectorStores.Pinecone",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.dataproviders.web.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.DataProviders.Web",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/elarion.carddav.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Elarion.CardDav",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.dataproviders.notion.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.DataProviders.Notion",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.parsers.audio.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.Parsers.Audio",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.parsers.email.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.Parsers.Email",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/elarion.migrations.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Elarion.Migrations",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.dataproviders.zendesk.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.DataProviders.Zendesk",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.security.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.Security",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/deltaq.bsdiff.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "DeltaQ.BsDiff",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.dataproviders.linear.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.DataProviders.Linear",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/nantuc.compiler.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Nantuc.Compiler",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/elarion.sql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Elarion.Sql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/elarion.messaging.inmemory.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Elarion.Messaging.InMemory",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/elarion.caching.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Elarion.Caching",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.security.audit.sqlite.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.Security.Audit.Sqlite",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/soenneker.timezones.lookup.11.0.258.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Soenneker.TimeZones.Lookup",
+      "nuget:version": "11.0.258"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.09.38/rag.net.dataproviders.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9b2cb652-9e1d-4c20-914f-68d38bc7d249",
+      "commitTimeStamp": "2026-12-12T22:09:38.0606774Z",
+      "nuget:id": "Rag.NET.DataProviders",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/soenneker.quark.gen.themes.11.0.372.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Soenneker.Quark.Gen.Themes",
+      "nuget:version": "11.0.372"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.aspnetcore.identity.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.AspNetCore.Identity",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.jsonrpc.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.JsonRpc",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.answerengines.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.AnswerEngines",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.vectorstores.weaviate.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.VectorStores.Weaviate",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.raptor.store.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.Raptor.Store",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.auditing.postgresql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.Auditing.PostgreSql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.graphrag.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.GraphRag",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.querytechniques.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.QueryTechniques",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.apppasswords.postgresql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.AppPasswords.PostgreSql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.ingestion.azureservicebus.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.Ingestion.AzureServiceBus",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/soenneker.serilog.sinks.r2.11.0.46.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Soenneker.Serilog.Sinks.R2",
+      "nuget:version": "11.0.46"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.dataproviders.microsoft365.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.DataProviders.Microsoft365",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/koto.testing.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Koto.Testing",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.vectorstores.pgvector.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.VectorStores.PgVector",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.dataproviders.gmail.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.DataProviders.Gmail",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.blobs.tus.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.Blobs.Tus",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.parsers.pdf.azuredocumentintelligence.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.Parsers.Pdf.AzureDocumentIntelligence",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.clientevents.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.ClientEvents.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.blobs.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.Blobs.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.webpush.sql.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.WebPush.Sql",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.aspnetcore.identity.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.AspNetCore.Identity",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/elarion.messaging.outbox.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Elarion.Messaging.Outbox",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.08.45/rag.net.parsers.vision.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3b17a506-3cd8-4897-b0d6-f7936e4a2646",
+      "commitTimeStamp": "2026-12-12T22:08:45.609264Z",
+      "nuget:id": "Rag.NET.Parsers.Vision",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/hyrest.abstractions.10.0.26.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "HyRest.Abstractions",
+      "nuget:version": "10.0.26"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/elarion.coordination.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Elarion.Coordination.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/rawcef.binaries.linux64.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "RawCef.Binaries.Linux64.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/koto.api.aspnetcore.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Koto.Api.AspNetCore",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/elarion.blobs.azure.0.5.3-preview.253.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Elarion.Blobs.Azure",
+      "nuget:version": "0.5.3-preview.253.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/rag.net.diagnostics.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Rag.NET.Diagnostics",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/elarion.auditing.entityframeworkcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Elarion.Auditing.EntityFrameworkCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/rag.net.mcp.aspnetcore.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Rag.NET.Mcp.AspNetCore",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/elarion.blobs.tus.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Elarion.Blobs.Tus",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/soenneker.utils.ratelimiting.factory.11.0.1288.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Soenneker.Utils.RateLimiting.Factory",
+      "nuget:version": "11.0.1288"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/elarion.aspnetcore.proxyidentity.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Elarion.AspNetCore.ProxyIdentity",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/rag.net.abstractions.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Rag.NET.Abstractions",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/rag.net.memory.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "Rag.NET.Memory",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.46/hyrest.10.0.26.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b704446a-a91e-4c7b-8ff0-07572769d292",
+      "commitTimeStamp": "2026-12-12T22:07:46.4960241Z",
+      "nuget:id": "HyRest",
+      "nuget:version": "10.0.26"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/ritten.opentofu.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Ritten.OpenTofu",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.reranking.cohere.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.Reranking.Cohere",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.dataproviders.box.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.DataProviders.Box",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/deltaq.commandline.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "DeltaQ.CommandLine",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.dataproviders.googledrive.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.DataProviders.GoogleDrive",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/elarion.aspnetcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Elarion.AspNetCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.telemetry.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.Telemetry",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/ritten.opentelemetry.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Ritten.OpenTelemetry",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/ritten.git.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Ritten.Git",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.dataproviders.github.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.DataProviders.GitHub",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.security.aspnetcore.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.Security.AspNetCore",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.diagnostics.aspnetcore.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.Diagnostics.AspNetCore",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/elarion.webpush.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Elarion.WebPush",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/elarion.aspnetcore.mcp.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Elarion.AspNetCore.Mcp",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/rag.net.api.grpc.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "Rag.NET.Api.Grpc",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.07.09/deltaq.suffixsorting.sais.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cf815231-89cc-49d0-bbeb-c20fd11e4dda",
+      "commitTimeStamp": "2026-12-12T22:07:09.0137009Z",
+      "nuget:id": "DeltaQ.SuffixSorting.SAIS",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/ritten.docker.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Ritten.Docker",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/rag.net.mcp.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Rag.NET.Mcp",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/elarion.blobs.aspnetcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Elarion.Blobs.AspNetCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/soenneker.msteams.sender.11.0.1178.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Soenneker.MsTeams.Sender",
+      "nuget:version": "11.0.1178"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/rag.net.chunking.templates.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Rag.NET.Chunking.Templates",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/rag.net.vectorstores.chroma.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Rag.NET.VectorStores.Chroma",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/koto.infrastructure.efcore.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Koto.Infrastructure.EFCore",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/elarion.connections.tcp.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Elarion.Connections.Tcp",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/rag.net.hosting.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Rag.NET.Hosting",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.06.15/rag.net.parsers.pdf.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "75d66e8a-3997-4bbe-9fd4-62c3f4ea876b",
+      "commitTimeStamp": "2026-12-12T22:06:15.5118198Z",
+      "nuget:id": "Rag.NET.Parsers.Pdf",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/rag.net.chunking.csharp.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Rag.NET.Chunking.CSharp",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/rag.net.resilience.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Rag.NET.Resilience",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/koto.observability.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Koto.Observability",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/soenneker.dtos.requestdataoptions.11.0.273.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Soenneker.Dtos.RequestDataOptions",
+      "nuget:version": "11.0.273"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/bitmagic.x16m.win-x64.0.1.107-g2c34f7f575.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "BitMagic.X16M.win-x64",
+      "nuget:version": "0.1.107-g2c34f7f575"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/rag.net.dataproviders.jira.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Rag.NET.DataProviders.Jira",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/rag.net.parsers.office.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Rag.NET.Parsers.Office",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/elarion.apppasswords.postgresql.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Elarion.AppPasswords.PostgreSql",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/elarion.aspnetcore.openapi.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Elarion.AspNetCore.OpenApi",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/elarion.blobs.azure.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Elarion.Blobs.Azure",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/elarion.abstractions.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Elarion.Abstractions",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/jakar.extensions.10.13.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Jakar.Extensions",
+      "nuget:version": "10.13.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/soenneker.autofaker.overrides.requests.entity.11.0.478.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Soenneker.AutoFaker.Overrides.Requests.Entity",
+      "nuget:version": "11.0.478"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.05.23/rag.net.vectorstores.redis.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ffe9ccf9-ae9a-44fd-968b-504278fdb63e",
+      "commitTimeStamp": "2026-12-12T22:05:23.8740786Z",
+      "nuget:id": "Rag.NET.VectorStores.Redis",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.04.26/deltaq.suffixsorting.abstractions.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4014df20-ed15-46b1-a36a-fc8119d3fc21",
+      "commitTimeStamp": "2026-12-12T22:04:26.447764Z",
+      "nuget:id": "DeltaQ.SuffixSorting.Abstractions",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.04.26/guiro.xunit.0.2.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4014df20-ed15-46b1-a36a-fc8119d3fc21",
+      "commitTimeStamp": "2026-12-12T22:04:26.447764Z",
+      "nuget:id": "Guiro.Xunit",
+      "nuget:version": "0.2.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.04.26/ritten.onepassword.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4014df20-ed15-46b1-a36a-fc8119d3fc21",
+      "commitTimeStamp": "2026-12-12T22:04:26.447764Z",
+      "nuget:id": "Ritten.OnePassword",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.04.26/nantuc.common.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4014df20-ed15-46b1-a36a-fc8119d3fc21",
+      "commitTimeStamp": "2026-12-12T22:04:26.447764Z",
+      "nuget:id": "Nantuc.Common",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.04.26/dbfacade.2.2.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4014df20-ed15-46b1-a36a-fc8119d3fc21",
+      "commitTimeStamp": "2026-12-12T22:04:26.447764Z",
+      "nuget:id": "DbFacade",
+      "nuget:version": "2.2.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.04.26/soenneker.blazor.creditcards.11.0.840.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4014df20-ed15-46b1-a36a-fc8119d3fc21",
+      "commitTimeStamp": "2026-12-12T22:04:26.447764Z",
+      "nuget:id": "Soenneker.Blazor.CreditCards",
+      "nuget:version": "11.0.840"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/soenneker.utils.httpclientcache.11.0.2201.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Soenneker.Utils.HttpClientCache",
+      "nuget:version": "11.0.2201"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/ritten.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Ritten",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/credfeto.enumeration.source.generation.1.2.176.2776-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Credfeto.Enumeration.Source.Generation",
+      "nuget:version": "1.2.176.2776-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/ritten.npm.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Ritten.Npm",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/deltaq.suffixsorting.libdivsufsort.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "DeltaQ.SuffixSorting.LibDivSufSort",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/nantuc.cli.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Nantuc.CLI",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/koto.scheduling.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Koto.Scheduling",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.03.29/nantuc.vmapplication.extensions.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "f503589e-224f-470f-928e-22b36d0dae7e",
+      "commitTimeStamp": "2026-12-12T22:03:29.5319496Z",
+      "nuget:id": "Nantuc.VmApplication.Extensions",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/nantuc.vmapplication.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Nantuc.VmApplication",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/rag.net.api.grpc.client.3.10.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Rag.NET.Api.Grpc.Client",
+      "nuget:version": "3.10.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/ritten.forgejo.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Ritten.Forgejo",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/ritten.nuget.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Ritten.NuGet",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/nantuc.kernel.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Nantuc.Kernel",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/koto.api.fastendpoints.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Koto.Api.FastEndpoints",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.02.28/nantuc.diagnostics.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "60a84ec8-9992-445e-b177-6fc72122198d",
+      "commitTimeStamp": "2026-12-12T22:02:28.2461229Z",
+      "nuget:id": "Nantuc.Diagnostics",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.01.28/koto.validation.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6e82f6c5-bdd9-4385-9839-bc8e2693db34",
+      "commitTimeStamp": "2026-12-12T22:01:28.1613472Z",
+      "nuget:id": "Koto.Validation",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.01.28/elarion.apppasswords.aspnetcore.0.5.3-preview.254.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6e82f6c5-bdd9-4385-9839-bc8e2693db34",
+      "commitTimeStamp": "2026-12-12T22:01:28.1613472Z",
+      "nuget:id": "Elarion.AppPasswords.AspNetCore",
+      "nuget:version": "0.5.3-preview.254.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.01.28/voucherly.sdk.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6e82f6c5-bdd9-4385-9839-bc8e2693db34",
+      "commitTimeStamp": "2026-12-12T22:01:28.1613472Z",
+      "nuget:id": "Voucherly.Sdk",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.01.28/ritten.dotnet.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6e82f6c5-bdd9-4385-9839-bc8e2693db34",
+      "commitTimeStamp": "2026-12-12T22:01:28.1613472Z",
+      "nuget:id": "Ritten.DotNet",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.01.28/soenneker.blazor.webpush.11.0.15.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6e82f6c5-bdd9-4385-9839-bc8e2693db34",
+      "commitTimeStamp": "2026-12-12T22:01:28.1613472Z",
+      "nuget:id": "Soenneker.Blazor.WebPush",
+      "nuget:version": "11.0.15"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.00.31/nantuc.contracts.0.42.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "7b512f76-3142-41fa-ab51-3f7ea793176c",
+      "commitTimeStamp": "2026-12-12T22:00:31.86767Z",
+      "nuget:id": "Nantuc.Contracts",
+      "nuget:version": "0.42.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.00.31/credfeto.enumeration.source.generation.attributes.1.2.175.2775.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "7b512f76-3142-41fa-ab51-3f7ea793176c",
+      "commitTimeStamp": "2026-12-12T22:00:31.86767Z",
+      "nuget:id": "Credfeto.Enumeration.Source.Generation.Attributes",
+      "nuget:version": "1.2.175.2775"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.22.00.31/soenneker.instantly.analytics.11.0.1794.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "7b512f76-3142-41fa-ab51-3f7ea793176c",
+      "commitTimeStamp": "2026-12-12T22:00:31.86767Z",
+      "nuget:id": "Soenneker.Instantly.Analytics",
+      "nuget:version": "11.0.1794"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.57/soenneker.instantly.accounts.11.0.2594.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "67dec61d-8e3a-4b45-b391-46a68cf610e7",
+      "commitTimeStamp": "2026-12-12T21:59:57.4757681Z",
+      "nuget:id": "Soenneker.Instantly.Accounts",
+      "nuget:version": "11.0.2594"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.57/bitmagic.x16e.linux-x64.0.1.107-g2c34f7f575.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "67dec61d-8e3a-4b45-b391-46a68cf610e7",
+      "commitTimeStamp": "2026-12-12T21:59:57.4757681Z",
+      "nuget:id": "BitMagic.X16E.linux-x64",
+      "nuget:version": "0.1.107-g2c34f7f575"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.20/koto.infrastructure.http.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "45ab02ba-72c8-403a-954e-0b7ab9a18cab",
+      "commitTimeStamp": "2026-12-12T21:59:20.2999269Z",
+      "nuget:id": "Koto.Infrastructure.Http",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.20/deltaq.2.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "45ab02ba-72c8-403a-954e-0b7ab9a18cab",
+      "commitTimeStamp": "2026-12-12T21:59:20.2999269Z",
+      "nuget:id": "DeltaQ",
+      "nuget:version": "2.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.20/ritten.bitwarden.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "45ab02ba-72c8-403a-954e-0b7ab9a18cab",
+      "commitTimeStamp": "2026-12-12T21:59:20.2999269Z",
+      "nuget:id": "Ritten.Bitwarden",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.20/koto.messaging.wolverine.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "45ab02ba-72c8-403a-954e-0b7ab9a18cab",
+      "commitTimeStamp": "2026-12-12T21:59:20.2999269Z",
+      "nuget:id": "Koto.Messaging.Wolverine",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.59.20/soenneker.blazor.google.tagmanager.11.0.492.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "45ab02ba-72c8-403a-954e-0b7ab9a18cab",
+      "commitTimeStamp": "2026-12-12T21:59:20.2999269Z",
+      "nuget:id": "Soenneker.Blazor.Google.TagManager",
+      "nuget:version": "11.0.492"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.45/ritten.github.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b91bdf58-03e9-4e54-b2c4-7cbccb189603",
+      "commitTimeStamp": "2026-12-12T21:58:45.5652113Z",
+      "nuget:id": "Ritten.GitHub",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.45/soenneker.managers.hashsaving.11.0.1470.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b91bdf58-03e9-4e54-b2c4-7cbccb189603",
+      "commitTimeStamp": "2026-12-12T21:58:45.5652113Z",
+      "nuget:id": "Soenneker.Managers.HashSaving",
+      "nuget:version": "11.0.1470"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.45/koto.testing.integration.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b91bdf58-03e9-4e54-b2c4-7cbccb189603",
+      "commitTimeStamp": "2026-12-12T21:58:45.5652113Z",
+      "nuget:id": "Koto.Testing.Integration",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.08/soenneker.extensions.datetime.dayofweek.11.0.1564.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "34f56a09-4669-4ef7-8bf2-3fe4624d4182",
+      "commitTimeStamp": "2026-12-12T21:58:08.7514888Z",
+      "nuget:id": "Soenneker.Extensions.DateTime.DayOfWeek",
+      "nuget:version": "11.0.1564"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.08/koto.messaging.wolverine.postgres.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "34f56a09-4669-4ef7-8bf2-3fe4624d4182",
+      "commitTimeStamp": "2026-12-12T21:58:08.7514888Z",
+      "nuget:id": "Koto.Messaging.Wolverine.Postgres",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.08/bitmagic.x16m.linux-x64.0.1.107-g2c34f7f575.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "34f56a09-4669-4ef7-8bf2-3fe4624d4182",
+      "commitTimeStamp": "2026-12-12T21:58:08.7514888Z",
+      "nuget:id": "BitMagic.X16M.linux-x64",
+      "nuget:version": "0.1.107-g2c34f7f575"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.08/novolis.astro.catalog.data.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "34f56a09-4669-4ef7-8bf2-3fe4624d4182",
+      "commitTimeStamp": "2026-12-12T21:58:08.7514888Z",
+      "nuget:id": "Novolis.Astro.Catalog.Data",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.58.08/koto.eventsourcing.marten.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "34f56a09-4669-4ef7-8bf2-3fe4624d4182",
+      "commitTimeStamp": "2026-12-12T21:58:08.7514888Z",
+      "nuget:id": "Koto.EventSourcing.Marten",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.57.26/koto.application.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "742e051f-4d37-4e46-a63a-2c73aeb7eb47",
+      "commitTimeStamp": "2026-12-12T21:57:26.2672633Z",
+      "nuget:id": "Koto.Application",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.57.26/dotnetangularboilerplate.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "742e051f-4d37-4e46-a63a-2c73aeb7eb47",
+      "commitTimeStamp": "2026-12-12T21:57:26.2672633Z",
+      "nuget:id": "DotnetAngularBoilerplate",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.57.26/ritten.commandline.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "742e051f-4d37-4e46-a63a-2c73aeb7eb47",
+      "commitTimeStamp": "2026-12-12T21:57:26.2672633Z",
+      "nuget:id": "Ritten.CommandLine",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.56.48/novolis.astro.catalog.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "95648de5-97a9-4fac-a4d9-911f59101807",
+      "commitTimeStamp": "2026-12-12T21:56:48.0293169Z",
+      "nuget:id": "Novolis.Astro.Catalog",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.56.04/soenneker.cosmos.repositories.shared.11.0.634.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57cdc932-88fb-4faa-a203-ab99ef7d81a7",
+      "commitTimeStamp": "2026-12-12T21:56:04.2872303Z",
+      "nuget:id": "Soenneker.Cosmos.Repositories.Shared",
+      "nuget:version": "11.0.634"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.56.04/ritten.core.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57cdc932-88fb-4faa-a203-ab99ef7d81a7",
+      "commitTimeStamp": "2026-12-12T21:56:04.2872303Z",
+      "nuget:id": "Ritten.Core",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.56.04/ritten.nschema.0.36.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57cdc932-88fb-4faa-a203-ab99ef7d81a7",
+      "commitTimeStamp": "2026-12-12T21:56:04.2872303Z",
+      "nuget:id": "Ritten.NSchema",
+      "nuget:version": "0.36.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.56.04/credfeto.enumeration.source.generation.attributes.1.2.176.2776-main.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57cdc932-88fb-4faa-a203-ab99ef7d81a7",
+      "commitTimeStamp": "2026-12-12T21:56:04.2872303Z",
+      "nuget:id": "Credfeto.Enumeration.Source.Generation.Attributes",
+      "nuget:version": "1.2.176.2776-main"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.56.04/meddlingidiot.greenlight.sdk.1.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "57cdc932-88fb-4faa-a203-ab99ef7d81a7",
+      "commitTimeStamp": "2026-12-12T21:56:04.2872303Z",
+      "nuget:id": "MeddlingIdiot.Greenlight.Sdk",
+      "nuget:version": "1.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.55.07/guiro.0.2.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a65d533c-bcd1-49a4-a968-e8660f377617",
+      "commitTimeStamp": "2026-12-12T21:55:07.2227842Z",
+      "nuget:id": "Guiro",
+      "nuget:version": "0.2.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.55.07/koto.domain.0.5.0-preview.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a65d533c-bcd1-49a4-a968-e8660f377617",
+      "commitTimeStamp": "2026-12-12T21:55:07.2227842Z",
+      "nuget:id": "Koto.Domain",
+      "nuget:version": "0.5.0-preview.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.55.07/novolis.astro.routing.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "a65d533c-bcd1-49a4-a968-e8660f377617",
+      "commitTimeStamp": "2026-12-12T21:55:07.2227842Z",
+      "nuget:id": "Novolis.Astro.Routing",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.54.15/bitmagic.x16e.win-x64.0.1.107-g2c34f7f575.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dae53073-1e8e-4be6-a9ea-c2e4369705fa",
+      "commitTimeStamp": "2026-12-12T21:54:15.8593003Z",
+      "nuget:id": "BitMagic.X16E.win-x64",
+      "nuget:version": "0.1.107-g2c34f7f575"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.54.15/efcore.richdomain.1.0.17.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dae53073-1e8e-4be6-a9ea-c2e4369705fa",
+      "commitTimeStamp": "2026-12-12T21:54:15.8593003Z",
+      "nuget:id": "EFCore.RichDomain",
+      "nuget:version": "1.0.17"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.54.15/soenneker.namecom.domains.11.0.1061.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dae53073-1e8e-4be6-a9ea-c2e4369705fa",
+      "commitTimeStamp": "2026-12-12T21:54:15.8593003Z",
+      "nuget:id": "Soenneker.NameCom.Domains",
+      "nuget:version": "11.0.1061"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.53.25/credfeto.enumeration.source.generation.1.2.175.2775.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "77755881-7e76-4786-a3c8-5410073543a3",
+      "commitTimeStamp": "2026-12-12T21:53:25.2030639Z",
+      "nuget:id": "Credfeto.Enumeration.Source.Generation",
+      "nuget:version": "1.2.175.2775"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.53.25/novolis.astro.assessment.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "77755881-7e76-4786-a3c8-5410073543a3",
+      "commitTimeStamp": "2026-12-12T21:53:25.2030639Z",
+      "nuget:id": "Novolis.Astro.Assessment",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/bitmagic.x16m.0.1.107-g2c34f7f575.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "BitMagic.X16M",
+      "nuget:version": "0.1.107-g2c34f7f575"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/soenneker.playwrights.crawler.11.0.441.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Soenneker.Playwrights.Crawler",
+      "nuget:version": "11.0.441"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/soenneker.blazor.masonry.11.0.2686.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Soenneker.Blazor.Masonry",
+      "nuget:version": "11.0.2686"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/cheesesolutions.build.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "CheeseSolutions.Build",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/vulthil.sharedkernel.api.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Vulthil.SharedKernel.Api",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/soenneker.blazor.utils.clipboard.11.0.219.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Soenneker.Blazor.Utils.Clipboard",
+      "nuget:version": "11.0.219"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/novolis.astro.plotting.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Novolis.Astro.Plotting",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/soenneker.redis.suite.11.0.3719.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Soenneker.Redis.Suite",
+      "nuget:version": "11.0.3719"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.52.41/soenneker.extensions.datetimeoffsets.days.11.0.239.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c79ca0ba-ed60-4171-b585-6db77c27c0b8",
+      "commitTimeStamp": "2026-12-12T21:52:41.4682487Z",
+      "nuget:id": "Soenneker.Extensions.DateTimeOffsets.Days",
+      "nuget:version": "11.0.239"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/rawcef.binaries.macosx64.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "RawCef.Binaries.Macosx64.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/soenneker.blazor.turnstile.11.0.3150.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "Soenneker.Blazor.Turnstile",
+      "nuget:version": "11.0.3150"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/bitmagic.x16e.0.1.107-g2c34f7f575.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "BitMagic.X16E",
+      "nuget:version": "0.1.107-g2c34f7f575"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/soenneker.blazor.datatables.11.0.3313.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "Soenneker.Blazor.DataTables",
+      "nuget:version": "11.0.3313"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/cratis.chronicle.testing.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "Cratis.Chronicle.Testing",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/rawcef.binaries.linuxarm64.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "RawCef.Binaries.Linuxarm64.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/rawcef.binaries.linuxarm64.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "RawCef.Binaries.Linuxarm64.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.49/soenneker.cosmos.client.11.0.3921.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3e9e6bda-4632-457b-ac9e-0b3a1cf50c4b",
+      "commitTimeStamp": "2026-12-12T21:51:49.9045581Z",
+      "nuget:id": "Soenneker.Cosmos.Client",
+      "nuget:version": "11.0.3921"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/govuk.dfe.corelibs.testing.2.0.1-prerelease.12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "GovUK.Dfe.CoreLibs.Testing",
+      "nuget:version": "2.0.1-prerelease.12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/rawcef.binaries.windowsarm64.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "RawCef.Binaries.Windowsarm64.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/soenneker.utils.yaml.11.0.297.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "Soenneker.Utils.Yaml",
+      "nuget:version": "11.0.297"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/soenneker.jsonschema.tocsharp.11.0.112.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "Soenneker.JsonSchema.ToCSharp",
+      "nuget:version": "11.0.112"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/soenneker.trustedform.blazor.11.0.585.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "Soenneker.TrustedForm.Blazor",
+      "nuget:version": "11.0.585"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/soenneker.instantly.unibox.11.0.2877.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "Soenneker.Instantly.Unibox",
+      "nuget:version": "11.0.2877"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.51.09/novolis.astro.overlay.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3cd923ab-9c52-4744-99d8-14a4f952d011",
+      "commitTimeStamp": "2026-12-12T21:51:09.3639152Z",
+      "nuget:id": "Novolis.Astro.Overlay",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/rawcef.binaries.windows32.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "RawCef.Binaries.Windows32.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/soenneker.utils.file.11.0.2385.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "Soenneker.Utils.File",
+      "nuget:version": "11.0.2385"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/winsw.2.15.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "WinSW",
+      "nuget:version": "2.15.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/cratis.chronicle.xunit.integration.v3.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "Cratis.Chronicle.XUnit.Integration.v3",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/vulthil.xunit.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "Vulthil.xUnit",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/rawcef.binaries.windows32.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "RawCef.Binaries.Windows32.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/soenneker.webhooks.signing.11.0.173.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "Soenneker.Webhooks.Signing",
+      "nuget:version": "11.0.173"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.50.24/soenneker.blazor.rrweb.record.11.0.144.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df3046e2-4f97-43a0-bdfb-839881e87001",
+      "commitTimeStamp": "2026-12-12T21:50:24.6969996Z",
+      "nuget:id": "Soenneker.Blazor.Rrweb.Record",
+      "nuget:version": "11.0.144"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/aiguiders.platform.intermediaterepresentation.melody.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "AIGuiders.Platform.IntermediateRepresentation.Melody",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/cheesesolutions.updater.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "CheeseSolutions.Updater",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/cratis.chronicle.xunit.integration.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "Cratis.Chronicle.XUnit.Integration",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/cratis.chronicle.workbench.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "Cratis.Chronicle.Workbench",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/rawcef.binaries.macosarm64.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "RawCef.Binaries.Macosarm64.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/soenneker.firmware.seapilot.11.0.119.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "Soenneker.Firmware.SeaPilot",
+      "nuget:version": "11.0.119"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/vulthil.sharedkernel.infrastructure.npgsql.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "Vulthil.SharedKernel.Infrastructure.Npgsql",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/novolis.astro.abstractions.2027.0.1.32.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "Novolis.Astro.Abstractions",
+      "nuget:version": "2027.0.1.32"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/govuk.dfe.corelibs.asyncprocessing.2.0.1-prerelease.12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "GovUK.Dfe.CoreLibs.AsyncProcessing",
+      "nuget:version": "2.0.1-prerelease.12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.49.24/rawcef.binaries.windowsarm64.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5dddbc3b-963a-43c5-9945-182e6181dc6e",
+      "commitTimeStamp": "2026-12-12T21:49:24.3125473Z",
+      "nuget:id": "RawCef.Binaries.Windowsarm64.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/cheesesolutions.updater.velopack.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "CheeseSolutions.Updater.Velopack",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/rawcef.binaries.linux64.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "RawCef.Binaries.Linux64.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/bitenovac.decompressioncalculator.model.11.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "Bitenovac.DecompressionCalculator.Model",
+      "nuget:version": "11.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/soenneker.quark.gen.tailwind.manifest.11.0.394.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "Soenneker.Quark.Gen.Tailwind.Manifest",
+      "nuget:version": "11.0.394"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/rawcef.binaries.linuxarm.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "RawCef.Binaries.Linuxarm.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/rawcef.binaries.linuxarm.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "RawCef.Binaries.Linuxarm.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/rawcef.binaries.windows64.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "RawCef.Binaries.Windows64.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/soenneker.blazor.utils.indexeddb.11.0.291.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "Soenneker.Blazor.Utils.IndexedDb",
+      "nuget:version": "11.0.291"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/aiguiders.platform.notations.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "AIGuiders.Platform.Notations",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/cheesesolutions.avalonia.desktop.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "CheeseSolutions.Avalonia.Desktop",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/soenneker.playwrights.testhosts.11.0.430.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "Soenneker.Playwrights.TestHosts",
+      "nuget:version": "11.0.430"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/tesserae.themes.kristall.26.12.74709.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "Tesserae.Themes.Kristall",
+      "nuget:version": "26.12.74709"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/cheesesolutions.platform.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "CheeseSolutions.Platform",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/soenneker.instantly.accounts.11.0.2593.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "Soenneker.Instantly.Accounts",
+      "nuget:version": "11.0.2593"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/rawcef.binaries.windows64.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "RawCef.Binaries.Windows64.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.48.38/govuk.dfe.corelibs.email.1.0.1-prerelease.12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b6aa23e8-77f5-48d8-831f-2c303c6ecd99",
+      "commitTimeStamp": "2026-12-12T21:48:38.2789974Z",
+      "nuget:id": "GovUK.Dfe.CoreLibs.Email",
+      "nuget:version": "1.0.1-prerelease.12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/aiguiders.platform.notations.argument.all.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "AIGuiders.Platform.Notations.Argument.All",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/rawcef.binaries.macosx64.release.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "RawCef.Binaries.Macosx64.Release",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/vulthil.messaging.rabbitmq.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Vulthil.Messaging.RabbitMq",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/aiguiders.platform.execution.language.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Language",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/catalystsharp.2026.12.12-beta.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "CatalystSharp",
+      "nuget:version": "2026.12.12-beta.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/vulthil.messaging.abstractions.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Vulthil.Messaging.Abstractions",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/vulthil.sharedkernel.infrastructure.cosmos.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Vulthil.SharedKernel.Infrastructure.Cosmos",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/cratis.chronicle.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Cratis.Chronicle",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/cheesesolutions.templates.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "CheeseSolutions.Templates",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/govuk.dfe.corelibs.notifications.1.0.1-prerelease.12.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "GovUK.Dfe.CoreLibs.Notifications",
+      "nuget:version": "1.0.1-prerelease.12"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/aiguiders.platform.execution.documentation.reports.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Documentation.Reports",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/beep.dynamic.1.0.5-build.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Beep.Dynamic",
+      "nuget:version": "1.0.5-build.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/vulthil.sharedkernel.infrastructure.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Vulthil.SharedKernel.Infrastructure",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.53/vulthil.sharedkernel.outbox.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6820b764-4d4a-48cb-8434-2594057b701a",
+      "commitTimeStamp": "2026-12-12T21:47:53.0997672Z",
+      "nuget:id": "Vulthil.SharedKernel.Outbox",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/aiguiders.platform.notations.argument.positional.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "AIGuiders.Platform.Notations.Argument.Positional",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/vulthil.messaging.inbox.cosmos.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "Vulthil.Messaging.Inbox.Cosmos",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/ncode.jwk.0.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "NCode.Jwk",
+      "nuget:version": "0.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/tesserae.themes.memphis.26.12.74709.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "Tesserae.Themes.Memphis",
+      "nuget:version": "26.12.74709"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/vulthil.sharedkernel.application.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "Vulthil.SharedKernel.Application",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/aiguiders.platform.execution.languageintelligence.relations.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "AIGuiders.Platform.Execution.LanguageIntelligence.Relations",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/cratis.chronicle.contracts.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "Cratis.Chronicle.Contracts",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/vulthil.messaging.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "Vulthil.Messaging",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/cheesesolutions.sdk.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "CheeseSolutions.Sdk",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.47.08/ltrdata.fusedotnet.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "4cbc8efc-932f-44cb-94bb-571cfb6093e4",
+      "commitTimeStamp": "2026-12-12T21:47:08.5588279Z",
+      "nuget:id": "LTRData.FuseDotNet",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/cheesesolutions.avalonia.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "CheeseSolutions.Avalonia",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/aiguiders.platform.execution.documentation.correspondence.core.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Documentation.Correspondence.Core",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/soenneker.instantly.suite.11.0.4499.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Soenneker.Instantly.Suite",
+      "nuget:version": "11.0.4499"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/bitenovac.decompressioncalculator.export.11.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Bitenovac.DecompressionCalculator.Export",
+      "nuget:version": "11.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/soenneker.blazor.filepond.11.0.4227.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Soenneker.Blazor.FilePond",
+      "nuget:version": "11.0.4227"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/soenneker.extensions.object.11.0.4502.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Soenneker.Extensions.Object",
+      "nuget:version": "11.0.4502"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/vulthil.sharedkernel.infrastructure.mysql.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Vulthil.SharedKernel.Infrastructure.MySql",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/aiguiders.platform.notations.keyboard.neovim.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "AIGuiders.Platform.Notations.Keyboard.Neovim",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/rawcef.binaries.linux32.release.1000.0.0-cef.101.0.18.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "RawCef.Binaries.Linux32.Release",
+      "nuget:version": "1000.0.0-cef.101.0.18.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/soenneker.tests.benchmark.11.0.289.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Soenneker.Tests.Benchmark",
+      "nuget:version": "11.0.289"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/vulthil.sharedkernel.infrastructure.relational.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Vulthil.SharedKernel.Infrastructure.Relational",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/soenneker.alerter.util.11.0.1251.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Soenneker.Alerter.Util",
+      "nuget:version": "11.0.1251"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/openshock.minimalevents.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "OpenShock.MinimalEvents",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/vulthil.messaging.inbox.relational.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Vulthil.Messaging.Inbox.Relational",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/vulthil.messaging.inbox.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Vulthil.Messaging.Inbox",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/aiguiders.platform.execution.utilities.adoption.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Utilities.Adoption",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/vulthil.messaging.testharness.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Vulthil.Messaging.TestHarness",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/rawcef.binaries.macosarm64.debug.1000.0.0-cef.158.0.7.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "RawCef.Binaries.Macosarm64.Debug",
+      "nuget:version": "1000.0.0-cef.158.0.7.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.46.27/soenneker.renovate.jobs.11.0.2043.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "cad340b0-d8d4-4fef-9077-dcb0e061d0fb",
+      "commitTimeStamp": "2026-12-12T21:46:27.3964167Z",
+      "nuget:id": "Soenneker.Renovate.Jobs",
+      "nuget:version": "11.0.2043"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/soenneker.adaptivecards.util.11.0.102.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Soenneker.AdaptiveCards.Util",
+      "nuget:version": "11.0.102"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.inputnotation.quarry.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.InputNotation.Quarry",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/ncode.jose.json.0.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "NCode.Jose.Json",
+      "nuget:version": "0.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.intermediaterepresentation.binding.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.IntermediateRepresentation.Binding",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/tesserae.themes.kontrast.26.12.74709.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Tesserae.Themes.Kontrast",
+      "nuget:version": "26.12.74709"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/cratis.chronicle.aspire.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Cratis.Chronicle.Aspire",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/soenneker.instantly.clientutil.11.0.826.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Soenneker.Instantly.ClientUtil",
+      "nuget:version": "11.0.826"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/vulthil.sharedkernel.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Vulthil.SharedKernel",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/vulthil.xunit.cosmos.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Vulthil.xUnit.Cosmos",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.intermediaterepresentation.command.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.IntermediateRepresentation.Command",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/rawcef.binaries.linux32.debug.1000.0.0-cef.101.0.18.ci.49028745818.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "RawCef.Binaries.Linux32.Debug",
+      "nuget:version": "1000.0.0-cef.101.0.18.ci.49028745818"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/cratis.chronicle.aspnetcore.19.240.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Cratis.Chronicle.AspNetCore",
+      "nuget:version": "19.240.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/ncode.cose.0.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "NCode.Cose",
+      "nuget:version": "0.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/ncode.jwt.abstractions.0.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "NCode.Jwt.Abstractions",
+      "nuget:version": "0.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/cheesesolutions.theme.0.22.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "CheeseSolutions.Theme",
+      "nuget:version": "0.22.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/vulthil.messaging.inbox.entityframeworkcore.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Vulthil.Messaging.Inbox.EntityFrameworkCore",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/soenneker.utils.string.11.0.3377.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Soenneker.Utils.String",
+      "nuget:version": "11.0.3377"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/vulthil.messaging.outbox.2.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Vulthil.Messaging.Outbox",
+      "nuget:version": "2.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.navigation.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Navigation",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.notations.keyboard.quarry.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Notations.Keyboard.Quarry",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.execution.commandplane.binding.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Execution.CommandPlane.Binding",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/soenneker.blazor.sheetmapper.11.0.814.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Soenneker.Blazor.SheetMapper",
+      "nuget:version": "11.0.814"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.execution.documentation.correspondence.resolve.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Documentation.Correspondence.Resolve",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.navigation.code.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Navigation.Code",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.navigation.policy.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Navigation.Policy",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.notations.presentation.topology.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Notations.Presentation.Topology",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.execution.documentation.linkcheck.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Documentation.LinkCheck",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/aiguiders.platform.execution.documentation.anchors.0.32.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "AIGuiders.Platform.Execution.Documentation.Anchors",
+      "nuget:version": "0.32.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/vulthil.sharedkernel.outbox.entityframeworkcore.2.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Vulthil.SharedKernel.Outbox.EntityFrameworkCore",
+      "nuget:version": "2.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/tesserae.themes.blaupause.26.12.74709.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Tesserae.Themes.Blaupause",
+      "nuget:version": "26.12.74709"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.12.21.45.47/soenneker.blazor.c15t.11.0.241.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6a15ea6a-407f-4171-ba8e-0635b844fe4d",
+      "commitTimeStamp": "2026-12-12T21:45:47.413754Z",
+      "nuget:id": "Soenneker.Blazor.C15t",
+      "nuget:version": "11.0.241"
+    }
+  ],
+  "@context": {
+    "@vocab": "http://schema.nuget.org/catalog#",
+    "nuget": "http://schema.nuget.org/schema#",
+    "items": {
+      "@id": "item",
+      "@container": "@set"
+    },
+    "parent": {
+      "@type": "@id"
+    },
+    "commitTimeStamp": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "nuget:lastCreated": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "nuget:lastEdited": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "nuget:lastDeleted": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    }
+  }
+}
