@@ -1,0 +1,3857 @@
+{
+  "@id": "https://api.nuget.org/v3/catalog0/page23828.json",
+  "@type": "CatalogPage",
+  "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+  "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+  "count": 478,
+  "parent": "https://api.nuget.org/v3/catalog0/index.json",
+  "items": [
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/reeve.workloads.abstractions.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "Reeve.Workloads.Abstractions",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/ecootherdatabasepersistencemappers.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "EcoOtherDatabasePersistenceMappers",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/reeve.workloads.entityframeworkcore.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "Reeve.Workloads.EntityFrameworkCore",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/dotnetorb.idlcompiler.1.0.11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "DotNetOrb.IdlCompiler",
+      "nuget:version": "1.0.11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/cw.assistant.extensions.navisworks.2025.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "CW.Assistant.Extensions.Navisworks.2025",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/cw.assistant.extensions.tekla.2024.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "CW.Assistant.Extensions.Tekla.2024",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.09.24/cw.assistant.extensions.revit.2023.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "df28a836-e1ec-4953-b997-669106502c68",
+      "commitTimeStamp": "2026-12-17T10:09:24.8375608Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2023",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/ecowpf.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "EcoWpf",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/ecowindowsforms.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "EcoWindowsForms",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/reeve.workloads.dependencyinjection.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "Reeve.Workloads.DependencyInjection",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/cw.assistant.extensions.tekla.2023.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "CW.Assistant.Extensions.Tekla.2023",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/cratis.cli.3.180.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "Cratis.Cli",
+      "nuget:version": "3.180.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/reqifsharp.11.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "ReqIFSharp",
+      "nuget:version": "11.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/reeve.workloads.providers.kubernetes.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "Reeve.Workloads.Providers.Kubernetes",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/browserstack.testadapter.0.57.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "BrowserStack.TestAdapter",
+      "nuget:version": "0.57.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/terminaux.images.8.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "Terminaux.Images",
+      "nuget:version": "8.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/cw.assistant.extensions.autocad.2027.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2027",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/reeve.workloads.entityframeworkcore.postgresql.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "Reeve.Workloads.EntityFrameworkCore.PostgreSql",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/cw.assistant.extensions.autocad.2026.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2026",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/mdriven.persistence.sqlite.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "MDriven.Persistence.SQLite.NetStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.38/cw.assistant.extensions.navisworks.2024.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fe008398-dee8-4bbf-9720-8bb5e720922b",
+      "commitTimeStamp": "2026-12-17T10:08:38.6295495Z",
+      "nuget:id": "CW.Assistant.Extensions.Navisworks.2024",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/mdriven.net.http.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "MDriven.Net.Http.netStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/mdriven.persistence.postgresql.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "MDriven.Persistence.PostgreSQL.netStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/cw.assistant.extensions.docs.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "CW.Assistant.Extensions.Docs",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/cw.assistant.extensions.autocad.2024.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2024",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/broiler.documents.markdown.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "Broiler.Documents.Markdown",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/mdriven.persistence.mysql.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "MDriven.Persistence.MySQL.NetStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/mdriven.persistence.vistadb.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "MDriven.Persistence.VistaDB.netstandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.08.01/mdriven.turnkey.clientcsharp.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "17453e2f-f632-4b96-82bc-1e3a0cd5c4cf",
+      "commitTimeStamp": "2026-12-17T10:08:01.9172803Z",
+      "nuget:id": "MDriven.Turnkey.ClientCSharp",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/reeve.workloads.domain.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "Reeve.Workloads.Domain",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/reqifsharp.extensions.6.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "ReqIFSharp.Extensions",
+      "nuget:version": "6.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/mdriven.persistence.webapi.core.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "MDriven.Persistence.WebApi.Core",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/reeve.workloads.manifest.1.10.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "Reeve.Workloads.Manifest",
+      "nuget:version": "1.10.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/fos.meraki.0.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "Fos.Meraki",
+      "nuget:version": "0.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/mdriven.handles.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "MDriven.Handles.netStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/cw.assistant.extensions.contracts.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "CW.Assistant.Extensions.Contracts",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/terminaux.spectre.8.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "Terminaux.Spectre",
+      "nuget:version": "8.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/zeiss.piweb.volume.4.1.0-beta0007-7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "Zeiss.PiWeb.Volume",
+      "nuget:version": "4.1.0-beta0007-7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/ecowebmvc.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "EcoWebMVC",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/mdriven.persistence.sqlserver.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "MDriven.Persistence.SqlServer.netStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/mdriven.persistence.netstandard.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "MDriven.Persistence.NetStandard",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/cratis.arc.screenplay.embedded.generation.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "Cratis.Arc.Screenplay.Embedded.Generation",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.07.26/cw.assistant.extensions.assistant.26.13.0-pullrequest1928.66.69130.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "801e3ac2-fc64-4522-acd9-f8146392c145",
+      "commitTimeStamp": "2026-12-17T10:07:26.5095039Z",
+      "nuget:id": "CW.Assistant.Extensions.Assistant",
+      "nuget:version": "26.13.0-PullRequest1928.66.69130"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/mdriven.mvc.core.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "MDriven.MVC.Core",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/terminaux.images.icons.8.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "Terminaux.Images.Icons",
+      "nuget:version": "8.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/pulumiverse.scaleway.1.66.0-alpha.1797499946.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "Pulumiverse.Scaleway",
+      "nuget:version": "1.66.0-alpha.1797499946"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/spire.presentation.11.12.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "Spire.Presentation",
+      "nuget:version": "11.12.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/terminaux.8.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "Terminaux",
+      "nuget:version": "8.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/ecosqlserver.7.2.0.17788.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "EcoSqlServer",
+      "nuget:version": "7.2.0.17788"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.06.38/ghul.test.11.6.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "597e4039-aeb9-4463-9463-7463c1aa00e7",
+      "commitTimeStamp": "2026-12-17T10:06:38.554367Z",
+      "nuget:id": "ghul.test",
+      "nuget:version": "11.6.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.58/cratis.arc.chronicle.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1b3f6476-20a3-47a1-8554-896d4890f4ac",
+      "commitTimeStamp": "2026-12-17T10:05:58.647672Z",
+      "nuget:id": "Cratis.Arc.Chronicle",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.58/cratis.arc.connections.azure.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1b3f6476-20a3-47a1-8554-896d4890f4ac",
+      "commitTimeStamp": "2026-12-17T10:05:58.647672Z",
+      "nuget:id": "Cratis.Arc.Connections.Azure",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.58/stringsyntaxattributeanalyzer.1.7.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1b3f6476-20a3-47a1-8554-896d4890f4ac",
+      "commitTimeStamp": "2026-12-17T10:05:58.647672Z",
+      "nuget:id": "StringSyntaxAttributeAnalyzer",
+      "nuget:version": "1.7.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.58/rvtmcp.server.2.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1b3f6476-20a3-47a1-8554-896d4890f4ac",
+      "commitTimeStamp": "2026-12-17T10:05:58.647672Z",
+      "nuget:id": "RvtMcp.Server",
+      "nuget:version": "2.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/cratis.arc.neo4j.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "Cratis.Arc.Neo4j",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/broiler.documents.xlsx.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "Broiler.Documents.Xlsx",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/coding4coffee.basics.2.4.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "Coding4Coffee.Basics",
+      "nuget:version": "2.4.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/dynatrace.oneagent.trimming.1.347.106.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "Dynatrace.OneAgent.Trimming",
+      "nuget:version": "1.347.106"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/pdftools.toolbox.1.17.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "PdfTools.Toolbox",
+      "nuget:version": "1.17.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/cratis.arc.availability.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "Cratis.Arc.Availability",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/agentworkbench.sdk.0.2.0-rc.17.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "AgentWorkbench.Sdk",
+      "nuget:version": "0.2.0-rc.17"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/antchain.sdk.insurance_saas.1.13.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "AntChain.SDK.INSURANCE_SAAS",
+      "nuget:version": "1.13.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/norbix.api.3.84.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "Norbix.Api",
+      "nuget:version": "3.84.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.05.07/ghul.mcp.2.5.17.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5f0e847f-5d2f-4afe-8710-f638025c889b",
+      "commitTimeStamp": "2026-12-17T10:05:07.0377391Z",
+      "nuget:id": "ghul.mcp",
+      "nuget:version": "2.5.17"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/norbix.hub.3.84.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Norbix.Hub",
+      "nuget:version": "3.84.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/broiler.documents.csv.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Broiler.Documents.Csv",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.arc.proxygenerator.build.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Arc.ProxyGenerator.Build",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.arc.chronicle.testing.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Arc.Chronicle.Testing",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/lucenesharp.analysis.tr.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "LuceneSharp.Analysis.Tr",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/broiler.documents.rtf.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Broiler.Documents.Rtf",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.arc.screenplay.embedded.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Arc.Screenplay.Embedded",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.testing.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Testing",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/baml-bridge.0.28.1-nightly.20261216.a.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "baml-bridge",
+      "nuget:version": "0.28.1-nightly.20261216.a"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.environments.3.180.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Environments",
+      "nuget:version": "3.180.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.arc.personalaccesstokens.chronicle.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Arc.PersonalAccessTokens.Chronicle",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.04.22/cratis.arc.screenplay.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "21cd9e9f-8383-4704-9e54-3e350f1e2986",
+      "commitTimeStamp": "2026-12-17T10:04:22.3736332Z",
+      "nuget:id": "Cratis.Arc.Screenplay",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/nsmithy.codecs.json.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "NSmithy.Codecs.Json",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/iceteagroup.winforms-nt.runner.1.0.0-preview.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "IceTeaGroup.WinForms-NT.Runner",
+      "nuget:version": "1.0.0-preview.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/cratis.arc.core.codeanalysis.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "Cratis.Arc.Core.CodeAnalysis",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/broiler.documents.odt.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "Broiler.Documents.Odt",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/antdesignwpf.1.0.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "AntDesignWpf",
+      "nuget:version": "1.0.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/cratis.arc.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "Cratis.Arc",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/socordia.templates.1.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "Socordia.Templates",
+      "nuget:version": "1.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/indrivo.audit.resourceaccessor.infrastructure.data.postgresql.1.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "Indrivo.Audit.ResourceAccessor.Infrastructure.Data.PostgreSql",
+      "nuget:version": "1.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.03.29/nsmithy.client.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6ec71106-3fce-4dc5-9856-bab5f50edb5a",
+      "commitTimeStamp": "2026-12-17T10:03:29.6556959Z",
+      "nuget:id": "NSmithy.Client",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/checkoutsdk.extensions.microsoft.6.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "CheckoutSDK.Extensions.Microsoft",
+      "nuget:version": "6.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.proxygenerator.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.ProxyGenerator",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.entityframeworkcore.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.EntityFrameworkCore",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.neo4j.chronicle.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.Neo4j.Chronicle",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/nsmithy.protocols.awsjson.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "NSmithy.Protocols.AwsJson",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/csfmt.win-x64.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "csfmt.win-x64",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/broiler.documents.doc.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Broiler.Documents.Doc",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.mongodb.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.MongoDB",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.codeanalysis.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.CodeAnalysis",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.personalaccesstokens.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.PersonalAccessTokens",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.mcp.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.Mcp",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/nsmithy.codecs.proto.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "NSmithy.Codecs.Proto",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/cratis.arc.neo4j.chronicle.testing.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "Cratis.Arc.Neo4j.Chronicle.Testing",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.52/wpflab.wpfruntime.1.1.2.1-test.20261217094145.159b95.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "428b4e82-1f3c-4951-ab4b-03baec49e7fb",
+      "commitTimeStamp": "2026-12-17T10:02:52.2177256Z",
+      "nuget:id": "WpfLab.WpfRuntime",
+      "nuget:version": "1.1.2.1-test.20261217094145.159b95"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/broiler.documents.ods.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Broiler.Documents.Ods",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/cratis.arc.core.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Cratis.Arc.Core",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/cratis.arc.chronicle.codeanalysis.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Cratis.Arc.Chronicle.CodeAnalysis",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/broiler.documents.docx.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Broiler.Documents.Docx",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/cw.assistant.extensions.tekla.2025.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "CW.Assistant.Extensions.Tekla.2025",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/broiler.documents.xls.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Broiler.Documents.Xls",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/nsmithy.server.aspnetcore.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "NSmithy.Server.AspNetCore",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/nsmithy.aws.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "NSmithy.Aws",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/cp.aspnetcore.signalr.client.rx.reactive.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "CP.AspNetCore.SignalR.Client.Rx.Reactive",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/broiler.documents.html.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Broiler.Documents.Html",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/indrivo.audit.resourceaccessor.infrastructure.data.1.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Indrivo.Audit.ResourceAccessor.Infrastructure.Data",
+      "nuget:version": "1.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/csfmt.any.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "csfmt.any",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/spire.presentationfor.netstandard.11.12.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "Spire.Presentationfor.NETStandard",
+      "nuget:version": "11.12.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/virtocommerce.xapi.core.3.1038.0-alpha.252-vcst-7351.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "VirtoCommerce.Xapi.Core",
+      "nuget:version": "3.1038.0-alpha.252-vcst-7351"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.02.17/virtocommerce.xcart.benchmark.core.3.1052.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fd23ddaf-ffa9-42f1-99b1-81c232aaee2b",
+      "commitTimeStamp": "2026-12-17T10:02:17.8524724Z",
+      "nuget:id": "VirtoCommerce.XCart.Benchmark.Core",
+      "nuget:version": "3.1052.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/autoblocklist.2.4.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "AutoBlockList",
+      "nuget:version": "2.4.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/vostok.hercules.consumers.2.0.10-pre000038.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "Vostok.Hercules.Consumers",
+      "nuget:version": "2.0.10-pre000038"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/antdesignwpf.1.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "AntDesignWpf",
+      "nuget:version": "1.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/simplyworks.cloudfiles.localtests.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "SimplyWorks.CloudFiles.LocalTests",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/cw.assistant.extensions.navisworks.2024.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "CW.Assistant.Extensions.Navisworks.2024",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/checkoutsdk.6.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "CheckoutSDK",
+      "nuget:version": "6.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/cratis.arc.neo4j.testing.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "Cratis.Arc.Neo4j.Testing",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/cratis.arc.swagger.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "Cratis.Arc.Swagger",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/virtocommerce.xcart.data.3.1052.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "VirtoCommerce.XCart.Data",
+      "nuget:version": "3.1052.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.38/nsmithy.http.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "53964741-acb3-4a87-9b75-00c0befa691d",
+      "commitTimeStamp": "2026-12-17T10:01:38.0514331Z",
+      "nuget:id": "NSmithy.Http",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/demaconsulting.yamllint.tool.0.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "DemaConsulting.YamlLint.Tool",
+      "nuget:version": "0.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/csfmt.win-arm64.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "csfmt.win-arm64",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/cratis.arc.testing.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "Cratis.Arc.Testing",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/broiler.documents.legacyoffice.0.1.0-preview.41.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "Broiler.Documents.LegacyOffice",
+      "nuget:version": "0.1.0-preview.41"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/cratis.arc.openapi.25.68.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "Cratis.Arc.OpenApi",
+      "nuget:version": "25.68.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/indrivo.audit.resourceaccessor.service.1.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "Indrivo.Audit.ResourceAccessor.Service",
+      "nuget:version": "1.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/demaconsulting.yamllint.0.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "DemaConsulting.YamlLint",
+      "nuget:version": "0.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/lucenesharp.analysis.th.jdkwordbreaker.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "LuceneSharp.Analysis.Th.JdkWordBreaker",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/csfmt.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "csfmt",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.01.01/nsmithy.protocols.rpcv2cbor.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "04a903d9-5a0e-4680-b95b-a502245c2d23",
+      "commitTimeStamp": "2026-12-17T10:01:01.0186462Z",
+      "nuget:id": "NSmithy.Protocols.RpcV2Cbor",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/fileguard.1.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "FileGuard",
+      "nuget:version": "1.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/cw.assistant.extensions.revit.2022.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2022",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/nsmithy.protocols.awsquery.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "NSmithy.Protocols.AwsQuery",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/azure.resourcemanager.elastic.1.2.0-beta.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "Azure.ResourceManager.Elastic",
+      "nuget:version": "1.2.0-beta.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/nsmithy.server.mcp.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "NSmithy.Server.Mcp",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/lucenesharp.opennlp.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "LuceneSharp.OpenNlp",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/wpflab.wpfruntime.1.1.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "WpfLab.WpfRuntime",
+      "nuget:version": "1.1.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/nsmithy.protocols.restjson.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "NSmithy.Protocols.RestJson",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/lucenesharp.suggest.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "LuceneSharp.Suggest",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/virtocommerce.xapi.data.3.1038.0-alpha.252-vcst-7351.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "VirtoCommerce.Xapi.Data",
+      "nuget:version": "3.1038.0-alpha.252-vcst-7351"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/csfmt.linux-x64.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "csfmt.linux-x64",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/nsmithy.protocols.grpc.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "NSmithy.Protocols.Grpc",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.10.00.22/lucenesharp.monitor.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ef5a499-44c0-4525-a7b7-42900201474a",
+      "commitTimeStamp": "2026-12-17T10:00:22.3306139Z",
+      "nuget:id": "LuceneSharp.Monitor",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/cw.assistant.extensions.revit.2025.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2025",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/nsmithy.eventstream.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "NSmithy.EventStream",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/indrivo.audit.accessor.contracts.1.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "Indrivo.Audit.Accessor.Contracts",
+      "nuget:version": "1.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/lucenesharp.grouping.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "LuceneSharp.Grouping",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/simplyworks.cloudfiles.gc.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "SimplyWorks.CloudFiles.GC",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/nsmithy.protocols.rpcv2.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "NSmithy.Protocols.RpcV2",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/spinyaff.razorpages.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "SpinYaff.RazorPages",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/nsmithy.server.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "NSmithy.Server",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/finbourne.sdk.0.1.228.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "Finbourne.Sdk",
+      "nuget:version": "0.1.228"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/satorimaging.threading.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "SatorImaging.Threading",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/pdftools.1.23.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "PdfTools",
+      "nuget:version": "1.23.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/iceteagroup.maui-nt.runner.1.0.0-preview.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "IceTeaGroup.MAUI-NT.Runner",
+      "nuget:version": "1.0.0-preview.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.44/nsmithy.msbuild.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1c360732-3b56-4158-87f9-e35c758721f7",
+      "commitTimeStamp": "2026-12-17T09:59:44.8718096Z",
+      "nuget:id": "NSmithy.MSBuild",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/azure.resourcemanager.costmanagement.priceestimation.1.0.0-beta.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "Azure.ResourceManager.CostManagement.PriceEstimation",
+      "nuget:version": "1.0.0-beta.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/dotnet-nsmithy.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "dotnet-nsmithy",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/csfmt.osx-arm64.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "csfmt.osx-arm64",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/csfmt.linux-arm64.2.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "csfmt.linux-arm64",
+      "nuget:version": "2.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/cp.aspnetcore.signalr.client.rx.2.0.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "CP.AspNetCore.SignalR.Client.Rx",
+      "nuget:version": "2.0.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/qpick.classmodifiers.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "Qpick.ClassModifiers",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/simplyworks.cloudfiles.oc.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "SimplyWorks.CloudFiles.OC",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/lucenesharp.spatial3d.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "LuceneSharp.Spatial3D",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/nsmithy.server.aspnetcore.docs.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "NSmithy.Server.AspNetCore.Docs",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/lucenesharp.sandbox.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "LuceneSharp.Sandbox",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/cw.assistant.extensions.tekla.2023.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "CW.Assistant.Extensions.Tekla.2023",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/iceteagroup.maui-nt.templates.1.0.0-preview.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "IceTeaGroup.MAUI-NT.Templates",
+      "nuget:version": "1.0.0-preview.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/baguserp.sales.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "BagusErp.Sales",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/virtocommerce.xcart.core.3.1052.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "VirtoCommerce.XCart.Core",
+      "nuget:version": "3.1052.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/iceteagroup.maui-nt.1.0.0-preview.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "IceTeaGroup.MAUI-NT",
+      "nuget:version": "1.0.0-preview.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/musselsheet.2.5.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "MusselSheet",
+      "nuget:version": "2.5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/lucenesharp.analysis.stempel.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "LuceneSharp.Analysis.Stempel",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/nsmithy.protocols.rpcv2json.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "NSmithy.Protocols.RpcV2Json",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/lucenesharp.analysis.kuromoji.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "LuceneSharp.Analysis.Kuromoji",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/lucenesharp.testframework.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "LuceneSharp.TestFramework",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.59.08/baguserp.manufacturing.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "6bf51ef9-5aa8-4147-8415-f2219fc4fe57",
+      "commitTimeStamp": "2026-12-17T09:59:08.3088734Z",
+      "nuget:id": "BagusErp.Manufacturing.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/baguserp.testing.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "BagusErp.Testing",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/lucenesharp.spatial4j.nts.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "LuceneSharp.Spatial4j.Nts",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/baguserp.caching.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "BagusErp.Caching",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/cw.assistant.extensions.navisworks.2026.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "CW.Assistant.Extensions.Navisworks.2026",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/nsmithy.templates.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "NSmithy.Templates",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/cdcd.identitycore.entities.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "CDCD.IdentityCore.Entities",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/cw.assistant.extensions.revit.2023.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2023",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/baguserp.localization.indonesia.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "BagusErp.Localization.Indonesia",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/lucenesharp.queryparser.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "LuceneSharp.QueryParser",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/musselgantt.2.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "MusselGantt",
+      "nuget:version": "2.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/lucenesharp.spatial4j.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "LuceneSharp.Spatial4j",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/lucenesharp.codecs.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "LuceneSharp.Codecs",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/baguserp.cli.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "BagusErp.Cli",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.58.28/lucenesharp.analysis.phonetic.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "63e413e7-7d96-422e-abd5-893d2ed591be",
+      "commitTimeStamp": "2026-12-17T09:58:28.4422987Z",
+      "nuget:id": "LuceneSharp.Analysis.Phonetic",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/nsmithy.codecs.cbor.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "NSmithy.Codecs.Cbor",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/indrivo.audit.resourceaccessor.infrastructure.data.sqlserver.1.2.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "Indrivo.Audit.ResourceAccessor.Infrastructure.Data.SqlServer",
+      "nuget:version": "1.2.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/cw.assistant.extensions.autocad.2025.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2025",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/cw.assistant.extensions.autocad.2027.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2027",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/cw.assistant.extensions.revit.2027.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2027",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/cw.assistant.extensions.navisworks.2025.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "CW.Assistant.Extensions.Navisworks.2025",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/baguserp.email.smtp.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "BagusErp.Email.Smtp",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/lucenesharp.join.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "LuceneSharp.Join",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/simplyworks.cloudfiles.filesystem.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "SimplyWorks.CloudFiles.FileSystem",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/lucenesharp.analysis.ckb.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "LuceneSharp.Analysis.Ckb",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/nsmithy.codecs.xml.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "NSmithy.Codecs.Xml",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/nsmithy.protocols.rest.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "NSmithy.Protocols.Rest",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/cw.assistant.extensions.autocad.2024.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2024",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.53/cw.assistant.extensions.docs.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "3f8926d0-b3fd-4a22-bb6e-05fdfab78d6f",
+      "commitTimeStamp": "2026-12-17T09:57:53.2113306Z",
+      "nuget:id": "CW.Assistant.Extensions.Docs",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/nsmithy.protocols.restxml.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "NSmithy.Protocols.RestXml",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.memory.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Memory",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/baguserp.templates.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "BagusErp.Templates",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.analysis.common.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Analysis.Common",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/iceteagroup.winforms-nt.1.0.0-preview.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "IceTeaGroup.WinForms-NT",
+      "nuget:version": "1.0.0-preview.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.analysis.morfologik.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Analysis.Morfologik",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.analysis.ar.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Analysis.Ar",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.analysis.morfologik.polish.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Analysis.Morfologik.Polish",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/datadog.android.trace.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "Datadog.Android.Trace",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/cdcd.charging.sqlsugar.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "CDCD.Charging.SqlSugar",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.facet.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Facet",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/nsmithy.core.0.25.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "NSmithy.Core",
+      "nuget:version": "0.25.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/baguserp.hosting.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "BagusErp.Hosting",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.classification.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Classification",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.icu.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Icu",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/musselcalendar.2.5.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "MusselCalendar",
+      "nuget:version": "2.5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.analysis.smartcn.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Analysis.SmartCn",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/baguserp.composition.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "BagusErp.Composition",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/lucenesharp.expressions.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "LuceneSharp.Expressions",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/baguserp.hr.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "BagusErp.Hr.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.57.17/regula.facesdk.webclient.8.5.958.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d2200f77-ff34-4d94-9050-ed38d53db59a",
+      "commitTimeStamp": "2026-12-17T09:57:17.0357406Z",
+      "nuget:id": "Regula.FaceSDK.WebClient",
+      "nuget:version": "8.5.958"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.crm.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Crm.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.inventory.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Inventory",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/soenneker.cloudflare.workers.kv.11.0.311.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "Soenneker.Cloudflare.Workers.Kv",
+      "nuget:version": "11.0.311"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/clamchart.4.7.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "ClamChart",
+      "nuget:version": "4.7.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/lucenesharp.core.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "LuceneSharp.Core",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.storage.azureblob.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Storage.AzureBlob",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.data.sqlite.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Data.Sqlite",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/cw.assistant.extensions.contracts.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "CW.Assistant.Extensions.Contracts",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.purchasing.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Purchasing.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/musselchart.2.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "MusselChart",
+      "nuget:version": "2.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.finance.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Finance",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/lucenesharp.analysis.opennlp.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "LuceneSharp.Analysis.OpenNlp",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/cdcd.identitycore.controllers.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "CDCD.IdentityCore.Controllers",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/simplyworks.cloudfiles.oc.extensions.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "SimplyWorks.CloudFiles.OC.Extensions",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.hr.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Hr",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/lucenesharp.replicator.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "LuceneSharp.Replicator",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/musselsheet.core.2.5.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "MusselSheet.Core",
+      "nuget:version": "2.5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/baguserp.iot.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "BagusErp.Iot",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/lucenesharp.highlighter.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "LuceneSharp.Highlighter",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/qpick.communication.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "Qpick.Communication",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/simplyworks.cloudfiles.localtests.extensions.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "SimplyWorks.CloudFiles.LocalTests.Extensions",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.56.37/cdcd.paylink.zhixiao.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c4ca7a61-4d78-42f6-a18a-ba53cb2ebfde",
+      "commitTimeStamp": "2026-12-17T09:56:37.798747Z",
+      "nuget:id": "CDCD.Paylink.ZhiXiao",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/cw.assistant.extensions.revit.2024.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2024",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/simplyworks.cloudfiles.as.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "SimplyWorks.CloudFiles.AS",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/baguserp.visual3d.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "BagusErp.Visual3D",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/qpick.intermecmodule.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "Qpick.IntermecModule",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/lucenesharp.misc.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "LuceneSharp.Misc",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/cw.assistant.extensions.revit.2026.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "CW.Assistant.Extensions.Revit.2026",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/cdcd.paylink.utility.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "CDCD.Paylink.Utility",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/lucenesharp.queries.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "LuceneSharp.Queries",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/cw.assistant.extensions.autocad.2026.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "CW.Assistant.Extensions.AutoCAD.2026",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/baguserp.crm.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "BagusErp.Crm",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/baguserp.purchasing.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "BagusErp.Purchasing",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/spinyaff.ui.chat.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "SpinYaff.UI.Chat",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/baguserp.inventory.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "BagusErp.Inventory.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.51/lucenesharp.analysis.morfologik.ukrainian.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "417452f0-35e6-480c-96b8-28873d5d93dd",
+      "commitTimeStamp": "2026-12-17T09:55:51.8195611Z",
+      "nuget:id": "LuceneSharp.Analysis.Morfologik.Ukrainian",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/baguserp.ai.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "BagusErp.Ai",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/simplyworks.cloudfiles.filesystem.extensions.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "SimplyWorks.CloudFiles.FileSystem.Extensions",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/cw.assistant.extensions.assistant.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "CW.Assistant.Extensions.Assistant",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/musseldiagram.core.2.5.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "MusselDiagram.Core",
+      "nuget:version": "2.5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/baguserp.data.sqlserver.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "BagusErp.Data.SqlServer",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/qpick.bob.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "Qpick.BOB",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/lucenesharp.analysis.cjk.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "LuceneSharp.Analysis.Cjk",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/baguserp.data.postgresql.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "BagusErp.Data.PostgreSql",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/musselgantt.core.2.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "MusselGantt.Core",
+      "nuget:version": "2.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/simplyworks.cloudfiles.as.extensions.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "SimplyWorks.CloudFiles.AS.Extensions",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/simplyworks.cloudfiles.gc.extensions.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "SimplyWorks.CloudFiles.GC.Extensions",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/iceteagroup.winforms-nt.templates.1.0.0-preview.9.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "IceTeaGroup.WinForms-NT.Templates",
+      "nuget:version": "1.0.0-preview.9"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/lucenesharp.analysis.th.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "LuceneSharp.Analysis.Th",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.55.12/lucenesharp.analysis.nori.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "54b658bf-3922-4f9b-b4f3-c5b3d0d7fd90",
+      "commitTimeStamp": "2026-12-17T09:55:12.0690081Z",
+      "nuget:id": "LuceneSharp.Analysis.Nori",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/cdcd.paylink.allinpay.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "CDCD.Paylink.Allinpay",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/baguserp.client.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "BagusErp.Client",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/baguserp.finance.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "BagusErp.Finance.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/qpick.classlogger.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "Qpick.Classlogger",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/qpick.printer.do.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "Qpick.Printer.DO",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/baguserp.manufacturing.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "BagusErp.Manufacturing",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/qpick.satomodule.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "Qpick.SatoModule",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/lucenesharp.analysis.fa.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "LuceneSharp.Analysis.Fa",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/cdcd.charging.core.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "CDCD.Charging.Core",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/simplyworks.cloudfiles.s3.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "SimplyWorks.CloudFiles.S3",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/baguserp.abstractions.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "BagusErp.Abstractions",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/lucenesharp.analysis.id.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "LuceneSharp.Analysis.Id",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/cw.assistant.extensions.navisworks.2027.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "CW.Assistant.Extensions.Navisworks.2027",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/baguserp.storage.s3.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "BagusErp.Storage.S3",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/baguserp.kernel.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "BagusErp.Kernel",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/lucenesharp.analysis.indic.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "LuceneSharp.Analysis.Indic",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/lucenesharp.spatial.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "LuceneSharp.Spatial",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/cdcd.charging.email.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "CDCD.Charging.Email",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.54.32/cw.assistant.extensions.tekla.2024.26.13.0-pullrequest1269.113.69129.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1f70c4d7-6233-424c-bf1d-1a452c8593e7",
+      "commitTimeStamp": "2026-12-17T09:54:32.3225081Z",
+      "nuget:id": "CW.Assistant.Extensions.Tekla.2024",
+      "nuget:version": "26.13.0-PullRequest1269.113.69129"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.identitycore.repositories.abstractions.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.IdentityCore.Repositories.Abstractions",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.paylink.baofoogatepay.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.Paylink.BaoFooGatePay",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/qpick.deepcopy.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "Qpick.DeepCopy",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/renree.test-package.0.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "renree.test-package",
+      "nuget:version": "0.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/mtd.bm.agv.pressuresimulation.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "MTD.BM.AGV.PressureSimulation",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/datadog.android.rum.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "Datadog.Android.Rum",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.charging.redismq.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.Charging.RedisMQ",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.charging.messagequeue.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.Charging.MessageQueue",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/musseldiagram.2.5.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "MusselDiagram",
+      "nuget:version": "2.5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/lucenesharp.analysis.icu.26.12.9455.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "LuceneSharp.Analysis.Icu",
+      "nuget:version": "26.12.9455"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/pulumi.std.2.4.0-alpha.1797499894.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "Pulumi.Std",
+      "nuget:version": "2.4.0-alpha.1797499894"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/qpick.printerdirector.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "Qpick.PrinterDirector",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/mtd.bm.agv.information.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "MTD.BM.AGV.Information",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.charging.alipay.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.Charging.Alipay",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/baguserp.sales.contracts.0.6.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "BagusErp.Sales.Contracts",
+      "nuget:version": "0.6.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.paylink.baofootransfer.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.Paylink.BaoFooTransfer",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/cdcd.paylink.ccb.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "CDCD.Paylink.CCB",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/qpick.network.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "Qpick.Network",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.53.40/renree.test-package.0.0.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "dd5b0906-a46e-4bcc-9d62-f3ac619baba7",
+      "commitTimeStamp": "2026-12-17T09:53:40.8422706Z",
+      "nuget:id": "renree.test-package",
+      "nuget:version": "0.0.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/indrivo.utilities.pagination.1.0.10.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "Indrivo.Utilities.Pagination",
+      "nuget:version": "1.0.10"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/simplyworks.cloudfiles.s3.extensions.10.0.6.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "SimplyWorks.CloudFiles.S3.Extensions",
+      "nuget:version": "10.0.6"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/cdcd.charging.cache.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "CDCD.Charging.Cache",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/cdcd.paylink.tianfupay.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "CDCD.Paylink.TianFuPay",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/renree.test-package-other.0.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "renree.test-package-other",
+      "nuget:version": "0.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/renree.test-package-other.0.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "renree.test-package-other",
+      "nuget:version": "0.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/fakka.proc.supervisor.1.572.31.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "FAkka.Proc.Supervisor",
+      "nuget:version": "1.572.31"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/qpick.enums.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "Qpick.Enums",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/cdcd.identitycore.services.abstractions.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "CDCD.IdentityCore.Services.Abstractions",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/qpick.exceptions.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "Qpick.Exceptions",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/perdub.arsoft.tools.net.doq.3.6.1-doq-11.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "perdub.ARSoft.Tools.Net.DoQ",
+      "nuget:version": "3.6.1-doq-11"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/renree.test-package.0.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "renree.test-package",
+      "nuget:version": "0.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.54/renree.test-package-other.0.0.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "b78c3244-9ee6-4916-980e-d563f76203d6",
+      "commitTimeStamp": "2026-12-17T09:52:54.4511129Z",
+      "nuget:id": "renree.test-package-other",
+      "nuget:version": "0.0.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/renree.test-package-other.0.0.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "renree.test-package-other",
+      "nuget:version": "0.0.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/cdcd.identitycore.services.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "CDCD.IdentityCore.Services",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/cdcd.charging.wechat.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "CDCD.Charging.Wechat",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/cdcd.paylink.baofoopay.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "CDCD.Paylink.BaoFooPay",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/qpick.printingmodule.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "Qpick.PrintingModule",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/igniteui.blazor.gridlite.2.0.0-rc.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "IgniteUI.Blazor.GridLite",
+      "nuget:version": "2.0.0-rc.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/cdcd.identitycore.repositories.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "CDCD.IdentityCore.Repositories",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/cdcd.paylink.xacbank.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "CDCD.Paylink.XACBank",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/qpick.serialnumber.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "Qpick.Serialnumber",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.52.15/renree.test-package-other.0.0.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "925d90a6-d92d-4fbb-95cb-05bcfdf0353b",
+      "commitTimeStamp": "2026-12-17T09:52:15.5745901Z",
+      "nuget:id": "renree.test-package-other",
+      "nuget:version": "0.0.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.38/renree.test-package-other.0.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1d512b06-1dbc-46f2-b415-e9224ef99363",
+      "commitTimeStamp": "2026-12-17T09:51:38.3851638Z",
+      "nuget:id": "renree.test-package-other",
+      "nuget:version": "0.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.38/cdcd.charging.serilog.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1d512b06-1dbc-46f2-b415-e9224ef99363",
+      "commitTimeStamp": "2026-12-17T09:51:38.3851638Z",
+      "nuget:id": "CDCD.Charging.Serilog",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.38/qpick.extensions.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1d512b06-1dbc-46f2-b415-e9224ef99363",
+      "commitTimeStamp": "2026-12-17T09:51:38.3851638Z",
+      "nuget:id": "Qpick.Extensions",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.38/qpick.zebramodule.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1d512b06-1dbc-46f2-b415-e9224ef99363",
+      "commitTimeStamp": "2026-12-17T09:51:38.3851638Z",
+      "nuget:id": "Qpick.ZebraModule",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.38/cdcd.paylink.baofoowechatpayscore.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1d512b06-1dbc-46f2-b415-e9224ef99363",
+      "commitTimeStamp": "2026-12-17T09:51:38.3851638Z",
+      "nuget:id": "CDCD.Paylink.BaoFooWechatPayScore",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.38/qpick.serialport.4.8.26351.1045-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "1d512b06-1dbc-46f2-b415-e9224ef99363",
+      "commitTimeStamp": "2026-12-17T09:51:38.3851638Z",
+      "nuget:id": "Qpick.SerialPort",
+      "nuget:version": "4.8.26351.1045-Beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.01/mbutils.testcontainers.rustfs.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9a1edd20-32b4-412a-894b-7c60cb81a64f",
+      "commitTimeStamp": "2026-12-17T09:51:01.4286512Z",
+      "nuget:id": "MbUtils.Testcontainers.RustFS",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.01/cdcd.charging.oss.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9a1edd20-32b4-412a-894b-7c60cb81a64f",
+      "commitTimeStamp": "2026-12-17T09:51:01.4286512Z",
+      "nuget:id": "CDCD.Charging.OSS",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.51.01/cdcd.charging.identity.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9a1edd20-32b4-412a-894b-7c60cb81a64f",
+      "commitTimeStamp": "2026-12-17T09:51:01.4286512Z",
+      "nuget:id": "CDCD.Charging.Identity",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.50.24/harbour.uicore.enterprise.16.4.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "91026076-91ad-4c64-ab7c-6da1d0ce555b",
+      "commitTimeStamp": "2026-12-17T09:50:24.1388872Z",
+      "nuget:id": "Harbour.UICore.Enterprise",
+      "nuget:version": "16.4.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.50.24/cdcd.charging.ratelimit.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "91026076-91ad-4c64-ab7c-6da1d0ce555b",
+      "commitTimeStamp": "2026-12-17T09:50:24.1388872Z",
+      "nuget:id": "CDCD.Charging.RateLimit",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.50.24/cdcd.charging.hangfire.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "91026076-91ad-4c64-ab7c-6da1d0ce555b",
+      "commitTimeStamp": "2026-12-17T09:50:24.1388872Z",
+      "nuget:id": "CDCD.Charging.Hangfire",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.49.48/rask.xlsx.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8873d35a-b0a4-46fb-84ad-0c794064c984",
+      "commitTimeStamp": "2026-12-17T09:49:48.9629994Z",
+      "nuget:id": "Rask.Xlsx",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.49.48/cdcd.charging.aspnetcore.1.3.14.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "8873d35a-b0a4-46fb-84ad-0c794064c984",
+      "commitTimeStamp": "2026-12-17T09:49:48.9629994Z",
+      "nuget:id": "CDCD.Charging.AspNetCore",
+      "nuget:version": "1.3.14"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.49.05/rask.testing.playwright.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66b868a8-1256-4af0-bced-934253dd5fa7",
+      "commitTimeStamp": "2026-12-17T09:49:05.2084458Z",
+      "nuget:id": "Rask.Testing.Playwright",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.49.05/rask.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66b868a8-1256-4af0-bced-934253dd5fa7",
+      "commitTimeStamp": "2026-12-17T09:49:05.2084458Z",
+      "nuget:id": "Rask",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.49.05/mtd.bm.agv.status.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "66b868a8-1256-4af0-bced-934253dd5fa7",
+      "commitTimeStamp": "2026-12-17T09:49:05.2084458Z",
+      "nuget:id": "MTD.BM.AGV.Status",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.48.27/virtocommerce.marketplacevendormodule.sync.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fbc9d4a8-b46a-423f-bca8-20e4102f9f15",
+      "commitTimeStamp": "2026-12-17T09:48:27.8470116Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Sync",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.48.27/rask.ui.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fbc9d4a8-b46a-423f-bca8-20e4102f9f15",
+      "commitTimeStamp": "2026-12-17T09:48:27.8470116Z",
+      "nuget:id": "Rask.Ui",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.48.27/rask.sqlite.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fbc9d4a8-b46a-423f-bca8-20e4102f9f15",
+      "commitTimeStamp": "2026-12-17T09:48:27.8470116Z",
+      "nuget:id": "Rask.SQLite",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.48.27/playgrifball.infinitespartanrender.client.0.1.300.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "fbc9d4a8-b46a-423f-bca8-20e4102f9f15",
+      "commitTimeStamp": "2026-12-17T09:48:27.8470116Z",
+      "nuget:id": "PlayGrifball.InfiniteSpartanRender.Client",
+      "nuget:version": "0.1.300"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.spa.hosting.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.Spa.Hosting",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.cli.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.Cli",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/mtd.bm.common.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "MTD.BM.Common",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/mtd.bm.wms.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "MTD.BM.WMS",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.wire.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.Wire",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.outbox.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.Outbox",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.data.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.Data",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.sqlite.entityframeworkcore.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.SQLite.EntityFrameworkCore",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.48/rask.testing.data.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d301792a-623d-4e2d-8451-019e7e87b4bb",
+      "commitTimeStamp": "2026-12-17T09:47:48.9048426Z",
+      "nuget:id": "Rask.Testing.Data",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/virtocommerce.marketplacevendormodule.data.mysql.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Data.MySql",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.auth.client.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.Auth.Client",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.server.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.Server",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.auth.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.Auth",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/pmad.ai.0.0.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Pmad.AI",
+      "nuget:version": "0.0.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.wasm.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.Wasm",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.dashboard.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.Dashboard",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.jobs.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.Jobs",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.47.11/rask.sqlite.litestream.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "9fc5af46-28ae-4417-b00d-b856f1f7d5f7",
+      "commitTimeStamp": "2026-12-17T09:47:11.9304943Z",
+      "nuget:id": "Rask.SQLite.Litestream",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/mtd.bm.wcs.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "MTD.BM.WCS",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/pulumiverse.scaleway.1.66.0-alpha.1797499985.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "Pulumiverse.Scaleway",
+      "nuget:version": "1.66.0-alpha.1797499985"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/rask.webpush.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "Rask.WebPush",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/mtd.bm.agv.tasks.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "MTD.BM.AGV.Tasks",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/spinyaff.data.ef.mysql.5.0.3-beta.2-preview.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "SpinYaff.Data.EF.MySql",
+      "nuget:version": "5.0.3-beta.2-preview"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/rask.pdf.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "Rask.Pdf",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/mtd.bm.agv.settings.9.2.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "MTD.BM.AGV.Settings",
+      "nuget:version": "9.2.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/virtocommerce.marketplacevendormodule.data.sqlserver.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Data.SqlServer",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/rask.sqlserver.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "Rask.SqlServer",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/rask.devtools.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "Rask.DevTools",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/virtocommerce.marketplacevendormodule.core.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Core",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/virtocommerce.marketplacevendormodule.data.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Data",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/rask.postgres.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "Rask.Postgres",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.46.36/fosrest.extensions.dependencyinjection.0.3.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "5ad45f3e-bc75-4aa6-8cec-143946808550",
+      "commitTimeStamp": "2026-12-17T09:46:36.889557Z",
+      "nuget:id": "FosRest.Extensions.DependencyInjection",
+      "nuget:version": "0.3.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/virtocommerce.marketplacevendormodule.data.postgresql.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Data.PostgreSql",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/rask.mail.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "Rask.Mail",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/hotchilli.umbraco.pagenotfound.17.0.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "HotChilli.Umbraco.PageNotFound",
+      "nuget:version": "17.0.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/fosrest.engine.powershell.0.3.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "FosRest.Engine.PowerShell",
+      "nuget:version": "0.3.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/rask.logging.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "Rask.Logging",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/spinyaff.data.ef.sqlserver.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "SpinYaff.Data.EF.SqlServer",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/rask.sqlite.snapshots.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "Rask.SQLite.Snapshots",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/eziriz.reactor.licensegenerator.7.7.5.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "Eziriz.Reactor.LicenseGenerator",
+      "nuget:version": "7.7.5"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.52/rask.storage.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "793ed0ee-3d89-4f9d-92ce-aa472e29d8df",
+      "commitTimeStamp": "2026-12-17T09:45:52.388619Z",
+      "nuget:id": "Rask.Storage",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.14/fosrest.engine.0.3.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "44707390-a7e9-4984-96ff-9c1c5c8cc761",
+      "commitTimeStamp": "2026-12-17T09:45:14.0129743Z",
+      "nuget:id": "FosRest.Engine",
+      "nuget:version": "0.3.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.14/spinyaff.configuration.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "44707390-a7e9-4984-96ff-9c1c5c8cc761",
+      "commitTimeStamp": "2026-12-17T09:45:14.0129743Z",
+      "nuget:id": "SpinYaff.Configuration",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.14/spinyaff.types.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "44707390-a7e9-4984-96ff-9c1c5c8cc761",
+      "commitTimeStamp": "2026-12-17T09:45:14.0129743Z",
+      "nuget:id": "SpinYaff.Types",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.14/spinyaff.data.legacy.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "44707390-a7e9-4984-96ff-9c1c5c8cc761",
+      "commitTimeStamp": "2026-12-17T09:45:14.0129743Z",
+      "nuget:id": "SpinYaff.Data.Legacy",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.14/rask.web.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "44707390-a7e9-4984-96ff-9c1c5c8cc761",
+      "commitTimeStamp": "2026-12-17T09:45:14.0129743Z",
+      "nuget:id": "Rask.Web",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.45.14/rask.testing.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "44707390-a7e9-4984-96ff-9c1c5c8cc761",
+      "commitTimeStamp": "2026-12-17T09:45:14.0129743Z",
+      "nuget:id": "Rask.Testing",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/timewarp.architecture.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "TimeWarp.Architecture",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/spinyaff.data.ef.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "SpinYaff.Data.EF",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/massivedotnet.extensions.dependencyinjection.0.5.0-ci.148.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "MassiveDotNet.Extensions.DependencyInjection",
+      "nuget:version": "0.5.0-ci.148"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/dhanman.shared.contracts.3.6.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "Dhanman.Shared.Contracts",
+      "nuget:version": "3.6.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/dapplo.stripwolf.formats.1.11.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "Dapplo.StripWolf.Formats",
+      "nuget:version": "1.11.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/rask.cache.0.24.1-alpha.0.2988.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "Rask.Cache",
+      "nuget:version": "0.24.1-alpha.0.2988"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/spinyaff.data.ef.postgresql.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "SpinYaff.Data.EF.PostgreSQL",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/vcmpextensionsamples.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "VcmpExtensionSamples",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/virtocommerce.marketplacevendormodule.export.3.1003.0-alpha.1049.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "VirtoCommerce.MarketplaceVendorModule.Export",
+      "nuget:version": "3.1003.0-alpha.1049"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/fosrest.tool.0.3.4.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "FosRest.Tool",
+      "nuget:version": "0.3.4"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.44.36/pmad.ai.llamasharp.0.0.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "706fdf6d-7a01-4cba-b3a7-b7d49cfcba5e",
+      "commitTimeStamp": "2026-12-17T09:44:36.2937408Z",
+      "nuget:id": "Pmad.AI.LlamaSharp",
+      "nuget:version": "0.0.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/stilo.calc.engine.1.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "Stilo.Calc.Engine",
+      "nuget:version": "1.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/massivedotnet.websocket.0.5.0-ci.148.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "MassiveDotNet.WebSocket",
+      "nuget:version": "0.5.0-ci.148"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/firemaster.management.0.5.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "FireMaster.Management",
+      "nuget:version": "0.5.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/pmad.ai.sourcegenerators.0.0.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "Pmad.AI.SourceGenerators",
+      "nuget:version": "0.0.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/stilo.calc.1.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "Stilo.Calc",
+      "nuget:version": "1.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/browserstack-sdk.1.61.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "browserstack-sdk",
+      "nuget:version": "1.61.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/pmad.ai.vision.imagesharp.0.0.7.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "Pmad.AI.Vision.ImageSharp",
+      "nuget:version": "0.0.7"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/deppoc.osx-x64.0.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "deppoc.osx-x64",
+      "nuget:version": "0.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/spinyaff.web.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "SpinYaff.Web",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/dapplo.stripwolf.archives.1.3.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "Dapplo.StripWolf.Archives",
+      "nuget:version": "1.3.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/massivedotnet.rest.0.5.0-ci.148.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "MassiveDotNet.Rest",
+      "nuget:version": "0.5.0-ci.148"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.53/spinyaff.data.ef.sqlite.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "eb840cf0-1511-4834-983f-e6653df1ddcc",
+      "commitTimeStamp": "2026-12-17T09:43:53.4026142Z",
+      "nuget:id": "SpinYaff.Data.EF.Sqlite",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.12/fleans.assistant.contracts.1.0.5-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "24ab98e5-368a-46de-9c37-79014adba9ef",
+      "commitTimeStamp": "2026-12-17T09:43:12.3239707Z",
+      "nuget:id": "Fleans.Assistant.Contracts",
+      "nuget:version": "1.0.5-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.12/massivedotnet.0.5.0-ci.148.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "24ab98e5-368a-46de-9c37-79014adba9ef",
+      "commitTimeStamp": "2026-12-17T09:43:12.3239707Z",
+      "nuget:id": "MassiveDotNet",
+      "nuget:version": "0.5.0-ci.148"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.12/timewarp.foundation.infrastructure.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "24ab98e5-368a-46de-9c37-79014adba9ef",
+      "commitTimeStamp": "2026-12-17T09:43:12.3239707Z",
+      "nuget:id": "TimeWarp.Foundation.Infrastructure",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.12/intelipp.static.win-x64.2026.2.0.420.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "24ab98e5-368a-46de-9c37-79014adba9ef",
+      "commitTimeStamp": "2026-12-17T09:43:12.3239707Z",
+      "nuget:id": "intelipp.static.win-x64",
+      "nuget:version": "2026.2.0.420"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.43.12/cratis.identity.contracts.1.13.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "24ab98e5-368a-46de-9c37-79014adba9ef",
+      "commitTimeStamp": "2026-12-17T09:43:12.3239707Z",
+      "nuget:id": "Cratis.Identity.Contracts",
+      "nuget:version": "1.13.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/deppoc.0.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "deppoc",
+      "nuget:version": "0.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/nagare.streams.kafka.0.28.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "Nagare.Streams.Kafka",
+      "nuget:version": "0.28.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/deppoc.osx-arm64.0.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "deppoc.osx-arm64",
+      "nuget:version": "0.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/datadog.android.core.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "Datadog.Android.Core",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/spinyaff.core.5.0.3-beta.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "SpinYaff.Core",
+      "nuget:version": "5.0.3-beta.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/msgreader.6.2.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "MsgReader",
+      "nuget:version": "6.2.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.42.28/fleans.cli.1.0.5-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "d4467feb-1f09-4a27-8326-a5862985fa9c",
+      "commitTimeStamp": "2026-12-17T09:42:28.0733735Z",
+      "nuget:id": "Fleans.Cli",
+      "nuget:version": "1.0.5-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/schwiftynet.2026.11.4.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "SchwiftyNET",
+      "nuget:version": "2026.11.4.2"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/timewarp.architecture.analyzers.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "TimeWarp.Architecture.Analyzers",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/cratis.showrunner.boxoffice.product.4.5.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "Cratis.Showrunner.BoxOffice.Product",
+      "nuget:version": "4.5.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/timewarp.architecture.attributes.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "TimeWarp.Architecture.Attributes",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/fleans.externaltasks.sdk.1.0.5-beta.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "Fleans.ExternalTasks.Sdk",
+      "nuget:version": "1.0.5-beta"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/datadog.maui.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "Datadog.Maui",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/intelmkl.static.win-x64.2026.3.0.544.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "intelmkl.static.win-x64",
+      "nuget:version": "2026.3.0.544"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.51/cratis.showrunner.guestlist.availability.4.5.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "ea6ced54-ee7a-4d98-9efd-a4142870f37e",
+      "commitTimeStamp": "2026-12-17T09:41:51.4946874Z",
+      "nuget:id": "Cratis.Showrunner.GuestList.Availability",
+      "nuget:version": "4.5.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.11/datadog.android.sessionreplay.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "387091fa-9aa5-41ef-86bc-0ff3e6559f1e",
+      "commitTimeStamp": "2026-12-17T09:41:11.6661652Z",
+      "nuget:id": "Datadog.Android.SessionReplay",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.11/datadog.android.logs.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "387091fa-9aa5-41ef-86bc-0ff3e6559f1e",
+      "commitTimeStamp": "2026-12-17T09:41:11.6661652Z",
+      "nuget:id": "Datadog.Android.Logs",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.11/deppoc.win-x64.0.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "387091fa-9aa5-41ef-86bc-0ff3e6559f1e",
+      "commitTimeStamp": "2026-12-17T09:41:11.6661652Z",
+      "nuget:id": "deppoc.win-x64",
+      "nuget:version": "0.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.11/cratis.identity.accesscontrol.authoring.1.13.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "387091fa-9aa5-41ef-86bc-0ff3e6559f1e",
+      "commitTimeStamp": "2026-12-17T09:41:11.6661652Z",
+      "nuget:id": "Cratis.Identity.AccessControl.Authoring",
+      "nuget:version": "1.13.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.11/cratis.showrunner.notes.4.5.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "387091fa-9aa5-41ef-86bc-0ff3e6559f1e",
+      "commitTimeStamp": "2026-12-17T09:41:11.6661652Z",
+      "nuget:id": "Cratis.Showrunner.Notes",
+      "nuget:version": "4.5.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.41.11/sharpastro.dir.12.4.15241.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "387091fa-9aa5-41ef-86bc-0ff3e6559f1e",
+      "commitTimeStamp": "2026-12-17T09:41:11.6661652Z",
+      "nuget:id": "SharpAstro.DIR",
+      "nuget:version": "12.4.15241+814db9420835a8c411cd05c40afd58cd2bc87143"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/cratis.showrunner.payments.mollie.4.5.3.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Cratis.Showrunner.Payments.Mollie",
+      "nuget:version": "4.5.3"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/nagare.messaging.kafka.0.28.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Nagare.Messaging.Kafka",
+      "nuget:version": "0.28.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/deppoc.linux-arm64.0.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "deppoc.linux-arm64",
+      "nuget:version": "0.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/timewarp.identity.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "TimeWarp.Identity",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/timewarp.foundation.contracts.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "TimeWarp.Foundation.Contracts",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/datadog.android.internal.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Datadog.Android.Internal",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/argon.xml.0.40.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Argon.Xml",
+      "nuget:version": "0.40.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/nagare.readqueries.0.28.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Nagare.ReadQueries",
+      "nuget:version": "0.28.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/timewarp.architecture.generators.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "TimeWarp.Architecture.Generators",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/bb84.entityframeworkcore.entities.5.1.1217.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "BB84.EntityFrameworkCore.Entities",
+      "nuget:version": "5.1.1217"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/nagare.sqlserver.0.28.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Nagare.SqlServer",
+      "nuget:version": "0.28.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/uwn.common.10.26.12.1707.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Uwn.Common",
+      "nuget:version": "10.26.12.1707"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/deppoc.win-arm64.0.1.1.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "deppoc.win-arm64",
+      "nuget:version": "0.1.1"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/cratis.identity.accesscontrol.boxoffice.1.13.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Cratis.Identity.AccessControl.BoxOffice",
+      "nuget:version": "1.13.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/datadog.android.binding.1.1.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Datadog.Android.Binding",
+      "nuget:version": "1.1.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/inteldal.devel.win-x64.2026.4.0.528.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "inteldal.devel.win-x64",
+      "nuget:version": "2026.4.0.528"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/argon.0.40.0.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "Argon",
+      "nuget:version": "0.40.0"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/timewarp.modules.2.0.0-beta.42.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "TimeWarp.Modules",
+      "nuget:version": "2.0.0-beta.42"
+    },
+    {
+      "@id": "https://api.nuget.org/v3/catalog0/data/2026.12.17.09.40.37/rudeysh.typewriter.cli.4.17.2-rudeysh.2.json",
+      "@type": "nuget:PackageDetails",
+      "commitId": "c28b81c0-7208-4355-8a66-247208b096e8",
+      "commitTimeStamp": "2026-12-17T09:40:37.1970324Z",
+      "nuget:id": "RudeySH.Typewriter.Cli",
+      "nuget:version": "4.17.2-rudeysh.2"
+    }
+  ],
+  "@context": {
+    "@vocab": "http://schema.nuget.org/catalog#",
+    "nuget": "http://schema.nuget.org/schema#",
+    "items": {
+      "@id": "item",
+      "@container": "@set"
+    },
+    "parent": {
+      "@type": "@id"
+    },
+    "commitTimeStamp": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "nuget:lastCreated": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "nuget:lastEdited": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "nuget:lastDeleted": {
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    }
+  }
+}
